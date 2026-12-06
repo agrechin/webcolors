@@ -31,7 +31,7 @@ To submit your pull requests:
 ## Report bugs using GitHub's issues
 
 We use GitHub issues to track public bugs. Report a bug by
-[opening a new issue](https://github.com/agrechin/gplcheck/issues/new).
+[opening a new issue](https://github.com/agrechin/webcolors/issues/new).
 
 ### Write bug reports with detail, background, and sample code
 
