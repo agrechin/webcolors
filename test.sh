@@ -23,8 +23,8 @@ docker build \
     --file Dockerfile \
     --platform linux/amd64,linux/arm64 \
     --annotation "org.opencontainers.image.created=$(date -u '+%Y-%m-%dT%H:%M:%SZ')" \
-    --annotation "org.opencontainers.image.url=https://github.com/andreygrechin/webcolors" \
-    --annotation "org.opencontainers.image.documentation=https://github.com/andreygrechin/webcolors/blob/main/README.md" \
+    --annotation "org.opencontainers.image.url=https://github.com/agrechin/webcolors" \
+    --annotation "org.opencontainers.image.documentation=https://github.com/agrechin/webcolors/blob/main/README.md" \
     --annotation "org.opencontainers.image.version=$(git describe --tags --always --dirty)" \
     --annotation "org.opencontainers.image.revision=$(git rev-parse --short HEAD)" \
     --annotation "org.opencontainers.image.source=$(git config --get remote.origin.url)" \

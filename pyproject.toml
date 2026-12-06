@@ -22,9 +22,9 @@ dev = [
 
 
 [project.urls]
-Homepage = "https://github.com/andreygrechin/webcolors"
-Changelog = "https://github.com/andreygrechin/webcolors/releases"
-License = "https://github.com/andreygrechin/webcolors/blob/main/LICENSE"
+Homepage = "https://github.com/agrechin/webcolors"
+Changelog = "https://github.com/agrechin/webcolors/releases"
+License = "https://github.com/agrechin/webcolors/blob/main/LICENSE"
 
 [tool.pyright]
 venvPath = "."

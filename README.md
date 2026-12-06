@@ -9,7 +9,7 @@ Images published in Docker Hub and GitHub Container Registry for easy
 consumption:
 
 1. [Docker Hub](https://hub.docker.com/r/andreygrechin/webcolors)
-2. [GitHub Container Registry](https://github.com/andreygrechin/webcolors/pkgs/container/webcolors)
+2. [GitHub Container Registry](https://github.com/agrechin/webcolors/pkgs/container/webcolors)
 
 For example, to pull and run:
 
@@ -32,15 +32,15 @@ open http://localhost:8084/
 ## GitHub
 
 ```sh
-docker run --rm --detach --publish 8085:8080 --pull always ghcr.io/andreygrechin/webcolors:latest
+docker run --rm --detach --publish 8085:8080 --pull always ghcr.io/agrechin/webcolors:latest
 open http://localhost:8085/
 
-docker run --rm --detach --publish 8086:8080 --pull always --env COLOR=gold ghcr.io/andreygrechin/webcolors:latest
+docker run --rm --detach --publish 8086:8080 --pull always --env COLOR=gold ghcr.io/agrechin/webcolors:latest
 open http://localhost:8086/
 
-docker run --rm --detach --publish 8087:8080 --pull always --env COLOR=blue ghcr.io/andreygrechin/webcolors:0.1.3
+docker run --rm --detach --publish 8087:8080 --pull always --env COLOR=blue ghcr.io/agrechin/webcolors:0.1.3
 open http://localhost:8087/
 
-docker run --rm --detach --publish 8088:8080 --pull always ghcr.io/andreygrechin/webcolors:0.1.3 --color red
+docker run --rm --detach --publish 8088:8080 --pull always ghcr.io/agrechin/webcolors:0.1.3 --color red
 open http://localhost:8088/
 ```
